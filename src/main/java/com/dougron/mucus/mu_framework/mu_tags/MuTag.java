@@ -49,4 +49,6 @@ public enum MuTag
 	DR_METER, DR_DOEF, DR_DISH, 
 	
 	LEFT_HAND, RIGHT_HAND, 
+	
+	IS_POST_EMBELLISHMENT,	// an embellishment after its structure tone (also IS_EMBELLISHMENT)
 }
