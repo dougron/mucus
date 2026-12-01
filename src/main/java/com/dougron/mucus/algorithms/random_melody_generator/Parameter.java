@@ -20,5 +20,6 @@ public enum Parameter
 	DURATION, PLUGIN_RUNNER, DURATION_EMBELLISHMENT, DURATION_STRUCTURE_TONE,
 	CHORD_ANALYZER,		// which ChordSequenceKeyAnalyzer works out the key and function of each chord
 	DYNAMIC,			// the overall dynamic (pp to ff) that note velocities are scaled from
-	POST_EMBELLISHMENT_GENERATOR	// embellishments after a structure tone (before the next structure tone's embellishments)
+	POST_EMBELLISHMENT_GENERATOR,	// embellishments after a structure tone (before the next structure tone's embellishments)
+	DURATION_POST_EMBELLISHMENT	// the durations of the embellishments after structure tones
 }
