@@ -51,4 +51,5 @@ public enum MuTag
 	LEFT_HAND, RIGHT_HAND, 
 	
 	IS_POST_EMBELLISHMENT,	// an embellishment after its structure tone (also IS_EMBELLISHMENT)
+	IS_PASSING_STRUCTURE_TONE,	// a structure tone passing between two others, not a chord tone of its own (also IS_STRUCTURE_TONE)
 }

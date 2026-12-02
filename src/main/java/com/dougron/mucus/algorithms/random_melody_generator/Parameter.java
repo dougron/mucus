@@ -21,5 +21,6 @@ public enum Parameter
 	CHORD_ANALYZER,		// which ChordSequenceKeyAnalyzer works out the key and function of each chord
 	DYNAMIC,			// the overall dynamic (pp to ff) that note velocities are scaled from
 	POST_EMBELLISHMENT_GENERATOR,	// embellishments after a structure tone (before the next structure tone's embellishments)
-	DURATION_POST_EMBELLISHMENT	// the durations of the embellishments after structure tones
+	DURATION_POST_EMBELLISHMENT,	// the durations of the embellishments after structure tones
+	PASSING_STRUCTURE_TONE_GENERATOR	// structure tones that are not chord tones, passing between chord-tone ones
 }
